@@ -1,7 +1,7 @@
 from sqlalchemy import create_engine
 
 engine = create_engine(
-    "postgresql://postgres:500104@localhost:5432/company_db"
+    "postgresql://postgres:PASSWORD@localhost:5432/company_db"
 )
 
 def load_to_postgres(data):
